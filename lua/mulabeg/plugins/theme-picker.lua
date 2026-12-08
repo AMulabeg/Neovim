@@ -17,6 +17,11 @@ local THEMES = {
     name = "catppuccin",
     colorscheme = "catppuccin-mocha",
   },
+  ["catppuccin-frappe"] = {
+    repo = "catppuccin/nvim",
+    name = "catppuccin",
+    colorscheme = "catppuccin-frappe",
+  },
   ["tokyo-night"] = {
     repo = "folke/tokyonight.nvim",
     name = "tokyonight.nvim",
