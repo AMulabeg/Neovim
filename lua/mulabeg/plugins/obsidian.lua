@@ -10,16 +10,16 @@ return {
     workspaces = {
       {
         name = "Life",
-        path = "~/Documents/Life Vault",
+        path = "~/Documents/Obsidian/Life Vault",
       },
 
       {
         name = "Uni",
-        path = "~/Documents/Uni Vault",
+        path = "~/Documents/Obsidian/Uni Vault",
       },
       {
         name = "Dev",
-        path = "~/Documents/Dev Vault/",
+        path = "~/Documents/Obsidian/Dev Vault/",
       },
     },
     ui = {
